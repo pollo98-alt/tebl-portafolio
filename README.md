@@ -4,9 +4,9 @@
 
 Página web, app Android y automatización para una pequeña empresa que paga por día trabajado. Está en uso real.
 
-[![Resumen de TEBL](capturas/01-resumen.png)](TEBL-demo.mp4)
+[![Resumen de TEBL](capturas/01-resumen.png)](https://pollo98-alt.github.io/)
 
-▶ [Ver la demostración (55 s)](TEBL-demo.mp4) · [Ver el aviso (32 s)](TEBL-aviso.mp4)
+▶ [**Ver el video en mi portafolio**](https://pollo98-alt.github.io/) · Descargar: [demostración](TEBL-demo.mp4), [aviso](TEBL-aviso.mp4)
 
 > Todas las personas, montos y comprobantes de estas imágenes y videos son **ficticios**. El código es privado
 > porque el sistema maneja datos reales de trabajadores.
