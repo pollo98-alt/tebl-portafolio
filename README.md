@@ -78,7 +78,7 @@ versiones del cálculo que puedan dar resultados distintos.
 pago solo entra si la versión sigue siendo la misma con que se calculó el saldo; si no, se pide revisar.
 
 **La base de datos es la última defensa.** Los permisos están en Postgres (RLS), no solo en las pantallas. Quien toma
-asistencia puede marcar solo el día de hoy y no puede registrar pagos.
+asistencia puede marcar solo el día de hoy y los tres anteriores, y no puede registrar pagos.
 
 **Nada se borra.** Pagos y adelantos no se editan ni se eliminan: se anulan con un motivo y queda registrado quién y
 cuándo.
@@ -93,10 +93,10 @@ se confirman antes de guardarse.
 
 | Tipo | Casos |
 |---|---|
-| Unitarias, web | 608 |
-| Unitarias, Android | 219 |
-| Integración, contra una base Postgres local | 144 |
-| De punta a punta, en un navegador real | 35 |
+| Unitarias, web | 663 |
+| Unitarias, Android | 238 |
+| Integración, contra una base Postgres local | 145 |
+| De punta a punta, en un navegador real | 43 |
 
 Las de integración prueban los permisos de cada rol, la concurrencia de los pagos y la anulación de movimientos.
 
